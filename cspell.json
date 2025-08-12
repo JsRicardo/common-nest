@@ -1,0 +1,14 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "dictionaries": ["custom-words"],
+  "dictionaryDefinitions": [
+    {
+      "name": "custom-words",
+      "path": "./cspell/cus_words",
+      "addWords": true
+    }
+  ],
+  "ignorePaths": ["node_modules/**", "dist/**", ".git/**", "*.log"],
+  "files": ["src/**/*.ts", "src/**/*.js", "README.md"]
+}
