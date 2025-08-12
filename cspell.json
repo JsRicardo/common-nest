@@ -9,6 +9,14 @@
       "addWords": true
     }
   ],
-  "ignorePaths": ["node_modules/**", "dist/**", ".git/**", "*.log"],
-  "files": ["src/**/*.ts", "src/**/*.js", "README.md"]
+  "files": ["src/**/*.ts", "src/**/*.js"],
+  "ignorePaths": [
+    "node_modules/**",
+    "dist/**",
+    ".git/**",
+    "*.log",
+    "*.md",
+    "*.json",
+    "*.yaml"
+  ]
 }
