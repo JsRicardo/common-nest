@@ -20,6 +20,9 @@ const schema = Joi.object({
   REDIS_DB: Joi.number().required(),
 
   PORT: Joi.number().required(),
+
+  MAIL_URL: Joi.string().uri().required(),
+  MAIL_FROM: Joi.string().email().required(),
 });
 
 @Module({
