@@ -1,9 +1,13 @@
-import { Controller, Get } from '@nestjs/common';
-import { UserService } from './user.service';
+import { Body, Controller, Get, Logger, Post } from '@nestjs/common';
 import { MailerService } from '@nestjs-modules/mailer';
+
+import { CreateUserDto } from './dto/user.dto';
+import { UserService } from './user.service';
 
 @Controller('user')
 export class UserController {
+  private readonly logger = new Logger(UserController.name);
+
   constructor(
     private readonly userService: UserService,
     private readonly mailerService: MailerService,
@@ -29,5 +33,11 @@ export class UserController {
       });
 
     return 'send mail';
+  }
+
+  @Post('/register')
+  register(@Body() createUserDto: CreateUserDto) {
+    this.logger.log(createUserDto);
+    return true;
   }
 }

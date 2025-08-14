@@ -21,7 +21,7 @@ const schema = Joi.object({
 
   PORT: Joi.number().required(),
 
-  MAIL_URL: Joi.string().uri().required(),
+  MAIL_URL: Joi.string().required(),
   MAIL_FROM: Joi.string().email().required(),
 });
 

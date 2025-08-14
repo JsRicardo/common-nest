@@ -2,6 +2,8 @@
 # 在这里添加项目中使用的特殊词汇
 COMMIT_EDITMSG
 common-nest
+errcode
+errmsg
 jsricardo
 pico
 smtps
