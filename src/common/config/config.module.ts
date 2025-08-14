@@ -19,6 +19,8 @@ const schema = Joi.object({
   REDIS_PASSWORD: Joi.string().required(),
   REDIS_DB: Joi.number().required(),
 
+  MONGODB_URL: Joi.string().required(),
+
   PORT: Joi.number().required(),
 
   MAIL_URL: Joi.string().required(),
